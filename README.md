@@ -1,13 +1,19 @@
+# 📢前排提示
+
+该仓库计划 PR 至 https://github.com/bjut-swift/BJUT-Helper ，这里资料更全，大家去看这里的资料即可，记得也给我一个 ⭐ 哦~
+
 ![alt text](喜报-1.jpg)
 
-# 北京工业大学计算机科学与技术（本科）课程资料及往年题
 # BJUT-CS
-希望学弟学妹们一起加入该项目，共同建设。
+
+北京工业大学计算机科学与技术（本科）课程资料及往年题 
+
+希望学弟学妹们一起加入该项目和BJUT-Helper项目，共同建设。
 
 ## Author's info
 Liyang Gao  
-BJUT CS(Experimental class) 2021-2025  
-BUAA CS 
+BJUT CS (Becheler) 2021-2025  
+BUAA CS (Master) 2025-
 
 ## Contact me
 Emails: oldgaoglycine@gmail.com  
