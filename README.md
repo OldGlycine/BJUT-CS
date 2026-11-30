@@ -1,6 +1,8 @@
 # 📢前排提示
 
-该仓库计划 PR 至 https://github.com/bjut-swift/BJUT-Helper ，这里资料更全，大家去看这里的资料即可，记得也给我一个 ⭐ 哦~
+该仓库计划 PR 至 [BJUT-Helper](https://github.com/bjut-swift/BJUT-Helper) ，这里资料更全，不过一些体积比较大的压缩包，比如硬件课设、数字逻辑实验代码，为了不让Helper仓库容量过大，都选择**仅仅放在本项目**，大家按需下载哦！记得给我们一个 ⭐ 哦~
+
+<img width="48" height="48" alt="007D9664" src="https://github.com/user-attachments/assets/797e2c57-6d31-4a21-9185-539ef079cf40" /> 提示：想下载单个文件夹的话，复制想下载的文件夹网址，粘贴入 [DownGit](https://minhaskamal.github.io/DownGit/#/home) 中，点击 Download 即可。
 
 ![alt text](喜报-1.jpg)
 
